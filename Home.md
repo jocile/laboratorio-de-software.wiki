@@ -1,4 +1,4 @@
-Bem vindo ao laboratoriodesoftware!
+Bem vindo ao laboratório de software!
 
 Aqui estou reunindo alguns modelos de artefatos do RUP usados para documentação em projetos de engenharia e análise de software.
 
